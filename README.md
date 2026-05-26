@@ -113,7 +113,7 @@ Explores regional sales distribution, state rankings, city performance, and prof
 ## 🖼️ Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](Executive_Overview.png)
+![Executive Overview](ExecutiveOverview.png)
 
 ### Product Insights
 ![Product Insights](Product_Insights.png)
